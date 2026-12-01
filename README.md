@@ -52,8 +52,8 @@ JHX//CORE es una aplicación para Windows que te da un **chat propio para Claude
 
 ## Instalar
 
-1. Descarga **`JHXCORE-Setup-V….zip`** desde [Releases](../../releases/latest).
-2. Extrae el zip y abre **`Instalar JHXCORE.exe`**.
+1. Descarga **`Instalar JHXCORE V….exe`** desde [Releases](../../releases/latest).
+2. Ábrelo (es un solo archivo, no hay que extraer nada).
 3. Sigue el asistente: normas de uso → carpeta → tipo de instalación → instalar.
 
 > Windows puede mostrar «Windows protegió su equipo» la primera vez, porque el instalador es nuevo y no tiene firma de editor comercial. Pulsa **Más información → Ejecutar de todas formas**.

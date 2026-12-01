@@ -2,20 +2,13 @@
 
 ## 1 · Descargar
 
-En [Releases](../../../releases/latest) descarga **`JHXCORE-Setup-V….zip`** (el otro archivo, «JHXCORE V… Portable.exe», es solo para las actualizaciones automáticas y no hace falta descargarlo).
+En [Releases](../../../releases/latest) descarga **`Instalar JHXCORE V….exe`** (el otro archivo, «JHXCORE V… Portable.exe», es solo para las actualizaciones automáticas y no hace falta descargarlo).
 
-Extrae el zip. Dentro encontrarás:
-
-```
-JHXCORE Setup/
-├── Instalar JHXCORE.exe     ← el instalador
-├── LEEME.txt
-└── NORMAS DE USO.txt
-```
+Es un solo archivo: no hay que extraer nada. Las normas de uso las muestra el propio instalador antes de instalar.
 
 ## 2 · El asistente
 
-Abre **`Instalar JHXCORE.exe`**. Son cinco pasos:
+Abre **`Instalar JHXCORE V….exe`**. Son cinco pasos:
 
 | Paso | Qué pasa |
 |---|---|
